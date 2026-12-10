@@ -11,7 +11,6 @@ from sqlalchemy import (
 from sqlalchemy.orm import declarative_base, relationship
 
 
-# Cambiar la contraseña si el usuario root tiene una
 DATABASE_URL = (
     "mysql+pymysql://blanqueriaMaria:bm123456@10.9.120.5:3306/Blanqueria-Maria"
 )
@@ -92,7 +91,6 @@ class DetalleVenta(Base):
     )
 
 
-# Crear todas las tablas mediante ORM
 Base.metadata.create_all(engine)
 
 print("Tablas creadas correctamente mediante ORM.")

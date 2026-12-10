@@ -1,6 +1,4 @@
-#!/bin/sh
-'''exec' "/home/etec/Descargas/ORM Database/.venv/bin/python3" "$0" "$@"
-' '''
+#!/home/etec/Descargas/ORM-Database/.venv/bin/python3
 # -*- coding: utf-8 -*-
 import re
 import sys
